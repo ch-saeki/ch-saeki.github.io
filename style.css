@@ -1,15 +1,16 @@
-:root{--bg:#fff;--fg:#1a1a1a;--muted:#666;--accent:#2563eb;--card:#f5f7fa;--line:#e3e6ea}
-@media (prefers-color-scheme:dark){:root{--bg:#111418;--fg:#e8eaed;--muted:#9aa0a6;--accent:#6ea8ff;--card:#1a1f26;--line:#2a313a}}
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#4d4d4d;--accent:#0017c1;--card:#f2f2f2;--line:#e6e6e6}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f2;--muted:#b3b3b3;--accent:#7096f8;--card:#1a1a1a;--line:#333}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
-a{color:var(--accent)}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:4px solid #000;outline-offset:2px;box-shadow:0 0 0 2px #ffd43d}
 .hero{padding:72px 0 40px;border-bottom:1px solid var(--line)}
 .hero h1{margin:0;font-size:2.4rem}
 .role{margin:4px 0 16px;color:var(--accent);font-weight:600}
 .lead{max-width:640px}
 nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px}
-nav a{text-decoration:none;font-weight:600}
+nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-weight:600}
 section{padding:40px 0 8px}
 h2{font-size:1.5rem;margin:0 0 16px;border-left:4px solid var(--accent);padding-left:12px}
 h3{margin:0 0 8px;font-size:1.1rem}
@@ -21,9 +22,10 @@ article{margin-bottom:28px}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;text-decoration:none;color:var(--fg)}
 .card:hover{border-color:var(--accent)}
 .card h3{word-break:break-all;color:var(--accent)}
+a.card h3{text-decoration:underline;text-underline-offset:3px}
 .card p{margin:0;color:var(--muted);font-size:.9rem}
 footer{margin-top:48px;padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
-.card small{font-size:.7rem;font-weight:400;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:6px}
+.card small{font-size:.75rem;font-weight:400;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:6px}
 div.card:hover{border-color:var(--line)}
 .note{margin-top:20px;color:var(--muted);font-size:.9rem}
 .job{border-left:2px solid var(--line);padding-left:16px;margin:0 0 20px}
@@ -33,4 +35,4 @@ div.card:hover{border-color:var(--line)}
 .sub{margin-top:32px}
 .oss{padding-left:0;list-style:none}
 .oss li{margin-bottom:8px}
-.oss span{font-size:.7rem;border:1px solid var(--line);border-radius:4px;padding:0 6px;color:var(--muted)}
+.oss span{font-size:.75rem;border:1px solid var(--line);border-radius:4px;padding:0 6px;color:var(--muted)}
