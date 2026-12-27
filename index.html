@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>佐伯 和也 | Portfolio</title>
 <meta name="description" content="ソフトウェアエンジニア 佐伯 和也のポートフォリオ。テスト自動化基盤、C/C++/C#、Python などの開発経験。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ch-saeki.github.io/">
+<meta property="og:title" content="佐伯 和也 | Portfolio">
+<meta property="og:description" content="E2Eテスト自動化基盤の設計・運用と、C/C++・C#・Python の開発。">
+<meta property="og:image" content="https://ch-saeki.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,23 +20,36 @@
     <h1>佐伯 和也</h1>
     <p class="role">ソフトウェアエンジニア</p>
     <p class="lead">E2Eテスト自動化基盤の設計・運用と、C/C++・C#・Python によるアプリ／ライブラリ開発。2021年から個人事業主として活動。</p>
+    <dl class="stats">
+      <div><dt>E2E自動テストを運用</dt><dd>約2,000 spec</dd></div>
+      <div><dt>テスト実行時間を短縮</dt><dd>約40分 → 20分台</dd></div>
+      <div><dt>OSSに修正がマージ</dt><dd><a href="https://github.com/SeleniumHQ/selenium/pull/10973">Selenium</a></dd></div>
+    </dl>
     <nav>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#works">Works</a>
       <a href="#contact">Contact</a>
+      <a href="https://zenn.dev/ukei">Zenn</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
+  <div class="cols">
   <section id="skills">
     <h2>Skills</h2>
+    <h3>テスト・CI</h3>
     <ul class="tags">
-      <li>TypeScript / Playwright</li><li>Ruby / Selenium</li><li>Python / Django</li>
-      <li>C / C++</li><li>C# (WPF)</li><li>gRPC</li>
-      <li>AWS (Lambda, S3, Secrets Manager)</li><li>GitHub Actions</li><li>Jenkins</li>
-      <li>Docker</li><li>Git / GitLab</li><li>Windows / macOS / Linux</li>
+      <li>TypeScript / Playwright</li><li>Ruby / Selenium</li><li>GitHub Actions</li><li>Jenkins</li>
+    </ul>
+    <h3>言語・フレームワーク</h3>
+    <ul class="tags">
+      <li>Python / Django</li><li>C / C++</li><li>C# (WPF)</li><li>gRPC</li>
+    </ul>
+    <h3>インフラ・環境</h3>
+    <ul class="tags">
+      <li>AWS (Lambda, S3, Secrets Manager)</li><li>Docker</li><li>Git / GitLab</li><li>Windows / macOS / Linux</li>
     </ul>
   </section>
 
@@ -48,41 +68,50 @@
     </article>
     <article>
       <h3>株式会社エイアールティ<span>2013.06 – 2021.05</span></h3>
-      <div class="job">
-        <h4>ロボット研磨システム開発<span>2020.09 – 2021.04 / Windows10</span></h4>
+      <details class="job">
+        <summary><h4>ロボット研磨システム開発<span>2020.09 – 2021.04 / Windows10</span></h4></summary>
         <p>光学メーカー向け。ライブラリのIF設計・実装、研磨実機での動作確認。</p>
-      </div>
-      <div class="job">
-        <h4>車載向けGUI構築ソフトウェアの移植<span>2020.07 – 2020.08 / C++・Raspberry Pi OS・git</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>車載向けGUI構築ソフトウェアの移植<span>2020.07 – 2020.08 / C++・Raspberry Pi OS・git</span></h4></summary>
         <p>OpenGL製3DViewerをOpenGL ES 3.0に対応させ、Raspberry Pi上へ移植。Arm/x86両プラットフォームで動作。</p>
-      </div>
-      <div class="job">
-        <h4>細胞観察画像管理システム開発<span>2018.11 – 2020.06 / Python・Django・gRPC・C#・GitLab</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>細胞観察画像管理システム開発<span>2018.11 – 2020.06 / Python・Django・gRPC・C#・GitLab</span></h4></summary>
         <p>光学メーカー向け。撮影画像の管理・解析Webシステムの、Pythonモジュールと画像アップロード用デスクトップアプリのIF設計・実装。gRPCで Python / C# / C++ 間のIFを統一仕様化。</p>
-      </div>
-      <div class="job">
-        <h4>カーナビ地図データアクセスライブラリ開発<span>2017.11 – 2018.10 / C/C++・MFC・Windows10・Ubuntu</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>カーナビ地図データアクセスライブラリ開発<span>2017.11 – 2018.10 / C/C++・MFC・Windows10・Ubuntu</span></h4></summary>
         <p>地図データ取得専用ライブラリの改善と新規API追加、システム状態管理仕様への対応、地図データシミュレーションアプリの更新。地図データ構造と既存ライブラリの仕様を読み解き、新データに合わせたIFを設計。</p>
-      </div>
-      <div class="job">
-        <h4>近赤外線カメラ撮影アプリケーション開発<span>2017.01 – 2017.10 / C# WPF・C/C++・Python</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>近赤外線カメラ撮影アプリケーション開発<span>2017.01 – 2017.10 / C# WPF・C/C++・Python</span></h4></summary>
         <p>光学メーカー向け。改修要望機能の検証・設計・実装。仕様提案から検証・実装まで証跡を残して進行。画像解析機能を別アプリとして先行開発し、要求を満たすか事前確認。</p>
-      </div>
-      <div class="job">
-        <h4>車載機器ソフトウェア向け CANテストツール開発<span>2015.11 – 2016.12 / CANoe・Windows10</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>車載機器ソフトウェア向け CANテストツール開発<span>2015.11 – 2016.12 / CANoe・Windows10</span></h4></summary>
         <p>CAN仕様を入力にテストツールを設計し、CANoeで実装。スケジュールを事前調整して期日内に完了し、以降も複数メーカー向けに継続受注。</p>
-      </div>
-      <div class="job">
-        <h4>車載情報制御端末システム評価<span>2013.06 – 2015.10 / Windows CE・Android・Redmine</span></h4>
+      </details>
+      <details class="job">
+        <summary><h4>車載情報制御端末システム評価<span>2013.06 – 2015.10 / Windows CE・Android・Redmine</span></h4></summary>
         <p>他SIerが開発するシステムのテストで、SW/HWの欠陥調査と仕様適合を確認。設計検証の再現テスト、液晶描画性能テスト、市場不具合の再現テスト、擬似環境での通信動作確認を担当。出荷前のバグ発見と修正後の確認をリリース日までに遅延なく完了。</p>
-      </div>
+      </details>
     </article>
   </section>
+
+  </div>
 
   <section id="works">
     <h2>Works</h2>
     <div class="cards">
-      <div class="card"><h3>Saburi <small>Private</small></h3><p>サブスク管理Webアプリ。React/TypeScript SPA、Googleログイン、Cloudflare D1、Gemini API、Stripe、Gmail API</p></div>
+      <div class="card featured">
+        <img src="saburi.png" width="390" height="780" alt="Saburi のホーム画面（デモ）。月平均支払額と近日の支払いの一覧">
+        <div>
+          <h3>Saburi <small>Private</small></h3>
+          <p>サブスク管理Webアプリ。React/TypeScript SPA、Googleログイン、Cloudflare D1、Gemini API、Stripe、Gmail API</p>
+          <p><a class="button" href="https://saburi.app/app?demo=1">ログインなしでデモを触る</a></p>
+        </div>
+      </div>
       <a class="card" href="https://github.com/ch-saeki/flexible-pass-gen"><h3>flexible-pass-gen</h3><p>Go 製パスワード生成ツール</p></a>
       <a class="card" href="https://github.com/ch-saeki/es_speedtest"><h3>es_speedtest</h3><p>speedtest cli の結果を Elasticsearch に送るスクリプト</p></a>
       <a class="card" href="https://github.com/ch-saeki/covid19-i18n-helper-niigata"><h3>covid19-i18n-helper-niigata</h3><p>新潟県 COVID-19 サイトの i18n 対応自動化スクリプト</p></a>
@@ -102,6 +131,7 @@
   <section id="contact">
     <h2>Contact</h2>
     <p><a href="https://github.com/ch-saeki">github.com/ch-saeki</a></p>
+    <p><a href="https://zenn.dev/ukei">zenn.dev/ukei</a></p>
   </section>
 </main>
 
