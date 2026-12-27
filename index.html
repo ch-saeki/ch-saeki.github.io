@@ -19,11 +19,11 @@
   <div class="wrap">
     <h1>佐伯 和也</h1>
     <p class="role">ソフトウェアエンジニア</p>
-    <p class="lead">E2Eテスト自動化基盤の設計・運用と、C/C++・C#・Python によるアプリ／ライブラリ開発。2021年から個人事業主として活動。</p>
+    <p class="lead">E2Eテスト自動化基盤の設計・運用や、C/C++・C#・Python でのアプリ／ライブラリ開発をしています。2021年から個人事業主です。</p>
     <dl class="stats">
-      <div><dt>E2E自動テストを運用</dt><dd>約2,000 spec</dd></div>
-      <div><dt>テスト実行時間を短縮</dt><dd>約40分 → 20分台</dd></div>
-      <div><dt>OSSに修正がマージ</dt><dd><a href="https://github.com/SeleniumHQ/selenium/pull/10973">Selenium</a></dd></div>
+      <div><dt>PlaywrightベースのE2Eテスト基盤で<br>運用しているテスト</dt><dd>約2,000 spec</dd></div>
+      <div><dt>PlaywrightベースのE2Eテスト基盤で<br>実行時間を短縮</dt><dd>約40分 → 20分台</dd></div>
+      <div><dt>OSS本体に修正がマージ</dt><dd><a href="https://github.com/SeleniumHQ/selenium/pull/10973">Selenium</a></dd></div>
     </dl>
     <nav>
       <a href="#skills">Skills</a>
@@ -57,13 +57,13 @@
     <h2>Experience</h2>
     <article>
       <h3>個人事業主（業務委託）<span>2021.05 – 現在</span></h3>
-      <p><strong>クラウド型会計システムのE2E自動テスト基盤</strong> — 設計・構築・運用・刷新</p>
+      <p><strong>クラウド型会計システムのE2E自動テスト基盤</strong>を設計・構築・運用・刷新</p>
       <ul>
         <li>1日2回リリースを支える約2,000 specのテストを運用</li>
-        <li>Ruby/Selenium → TypeScript/Playwright へ移行。アクセシビリティ属性ベースのロケーターへ刷新</li>
+        <li>Ruby/Selenium → TypeScript/Playwright へ移行。ロケーターはアクセシビリティ属性を使う方式に刷新</li>
         <li>テスト整理と合わせて実行時間を約40分 → 20分台へ短縮（約50%減）</li>
-        <li>Jenkins(EC2) → GitHub Actions(Self-hosted runner) + AWS へ移行。Slackから実行可能に</li>
-        <li>独自の非同期待機ヘルパー、内部API利用のテストデータ準備高速化、運用ガイドライン整備</li>
+        <li>Jenkins(EC2) → GitHub Actions(Self-hosted runner) + AWS へ移行。テストをSlackから実行できるように</li>
+        <li>独自の非同期待機ヘルパーを作成。内部APIを使ってテストデータの準備を高速化し、運用ガイドラインも整備</li>
       </ul>
     </article>
     <article>
@@ -78,7 +78,7 @@
       </details>
       <details class="job">
         <summary><h4>細胞観察画像管理システム開発<span>2018.11 – 2020.06 / Python・Django・gRPC・C#・GitLab</span></h4></summary>
-        <p>光学メーカー向け。撮影画像の管理・解析Webシステムの、Pythonモジュールと画像アップロード用デスクトップアプリのIF設計・実装。gRPCで Python / C# / C++ 間のIFを統一仕様化。</p>
+        <p>光学メーカー向け。撮影画像を管理・解析するWebシステムで、Pythonモジュールと画像アップロード用デスクトップアプリのIFを設計・実装。Python / C# / C++ 間のIFは gRPC で仕様を統一。</p>
       </details>
       <details class="job">
         <summary><h4>カーナビ地図データアクセスライブラリ開発<span>2017.11 – 2018.10 / C/C++・MFC・Windows10・Ubuntu</span></h4></summary>
@@ -86,15 +86,15 @@
       </details>
       <details class="job">
         <summary><h4>近赤外線カメラ撮影アプリケーション開発<span>2017.01 – 2017.10 / C# WPF・C/C++・Python</span></h4></summary>
-        <p>光学メーカー向け。改修要望機能の検証・設計・実装。仕様提案から検証・実装まで証跡を残して進行。画像解析機能を別アプリとして先行開発し、要求を満たすか事前確認。</p>
+        <p>光学メーカー向け。改修要望のあった機能を検証・設計・実装。仕様の提案から検証・実装まで、証跡を残しながら進行。画像解析機能は別アプリとして先に開発し、要求を満たすかを事前に確認。</p>
       </details>
       <details class="job">
         <summary><h4>車載機器ソフトウェア向け CANテストツール開発<span>2015.11 – 2016.12 / CANoe・Windows10</span></h4></summary>
-        <p>CAN仕様を入力にテストツールを設計し、CANoeで実装。スケジュールを事前調整して期日内に完了し、以降も複数メーカー向けに継続受注。</p>
+        <p>CAN仕様を入力にテストツールを設計し、CANoeで実装。事前にスケジュールを調整して期日内に完了。その後も複数のメーカー向けに継続して受注。</p>
       </details>
       <details class="job">
         <summary><h4>車載情報制御端末システム評価<span>2013.06 – 2015.10 / Windows CE・Android・Redmine</span></h4></summary>
-        <p>他SIerが開発するシステムのテストで、SW/HWの欠陥調査と仕様適合を確認。設計検証の再現テスト、液晶描画性能テスト、市場不具合の再現テスト、擬似環境での通信動作確認を担当。出荷前のバグ発見と修正後の確認をリリース日までに遅延なく完了。</p>
+        <p>他SIerが開発するシステムのテストで、SW/HWの欠陥調査と仕様適合を確認。設計検証の再現テスト、液晶描画性能テスト、市場不具合の再現テスト、擬似環境での通信動作確認を担当。出荷前のバグ発見と修正後の確認を、リリース日までに遅れず完了。</p>
       </details>
     </article>
   </section>
@@ -118,12 +118,12 @@
     </div>
     <h3 class="sub">Open Source Contributions</h3>
     <ul class="oss">
-      <li><a href="https://github.com/SeleniumHQ/selenium/pull/10973">SeleniumHQ/selenium #10973</a> <span>Merged</span> — [ruby] platform.rb の不要でバグを生むコードを削除</li>
-      <li><a href="https://github.com/asehmi/auth-simple-for-streamlit/pull/7">auth-simple-for-streamlit #7</a> <span>Merged</span> — Cookie による自動ログイン機能を実装</li>
-      <li><a href="https://github.com/asehmi/auth-simple-for-streamlit/pull/6">auth-simple-for-streamlit #6</a> <span>Merged</span> — パスワード入力欄の type を修正</li>
-      <li><a href="https://github.com/JunSotaSoftware/Backup/pull/15">JunSotaSoftware/Backup #15</a> <span>Merged</span> — x64 版で起動できるよう修正（C）</li>
-      <li><a href="https://github.com/microsoft/playwright/issues/43218">microsoft/playwright #43218</a> <span>Issue</span> — AndroidDevice.wait() が約3秒でタイムアウトするリグレッションを報告</li>
-      <li><a href="https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/issues/22">docker-compose-elasticsearch-kibana #22</a> <span>Issue</span> — メモリ制限エラーを報告</li>
+      <li><a href="https://github.com/SeleniumHQ/selenium/pull/10973">SeleniumHQ/selenium #10973</a> <span>Merged</span> [ruby] platform.rb から、不要でバグの原因になるコードを削除</li>
+      <li><a href="https://github.com/asehmi/auth-simple-for-streamlit/pull/7">auth-simple-for-streamlit #7</a> <span>Merged</span> Cookie による自動ログイン機能を実装</li>
+      <li><a href="https://github.com/asehmi/auth-simple-for-streamlit/pull/6">auth-simple-for-streamlit #6</a> <span>Merged</span> パスワード入力欄の type を修正</li>
+      <li><a href="https://github.com/JunSotaSoftware/Backup/pull/15">JunSotaSoftware/Backup #15</a> <span>Merged</span> x64 版で起動できるよう修正（C）</li>
+      <li><a href="https://github.com/microsoft/playwright/issues/43218">microsoft/playwright #43218</a> <span>Issue</span> AndroidDevice.wait() が約3秒でタイムアウトするリグレッションを報告</li>
+      <li><a href="https://github.com/maxyermayank/docker-compose-elasticsearch-kibana/issues/22">docker-compose-elasticsearch-kibana #22</a> <span>Issue</span> メモリ制限エラーを報告</li>
     </ul>
     <p class="note">非公開リポジトリでの経験：Python（Selenium を使った Web 自動化・スクレイピング）、C++、Terraform による AWS 構成管理、TypeScript / React、Cloudflare。</p>
   </section>
